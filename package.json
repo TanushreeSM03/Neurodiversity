@@ -1,0 +1,32 @@
+{
+  "name": "neuro-vr-training",
+  "version": "1.0.0",
+  "description": "VR-powered vocational training simulation for neurodiverse students",
+  "main": "index.js",
+  "scripts": {
+    "webapp": "cd webapp && npm run dev",
+    "webapp:build": "cd webapp && npm run build",
+    "seed": "node seed-database.cjs",
+    "create-admin": "node create-test-admin.cjs",
+    "deploy:rules": "npx firebase deploy --only firestore:rules",
+    "deploy:indexes": "npx firebase deploy --only firestore:indexes",
+    "deploy:firestore": "npx firebase deploy --only firestore",
+    "emulators": "npx firebase emulators:start",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "vr",
+    "training",
+    "neurodiversity",
+    "education",
+    "firebase"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "express": "^5.2.1",
+    "firebase-admin": "^13.6.0",
+    "firebase-tools": "^15.1.0"
+  }
+}

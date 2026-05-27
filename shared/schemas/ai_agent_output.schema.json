@@ -1,0 +1,187 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "AIAgentOutput",
+    "type": "object",
+    "required": [
+        "timestamp",
+        "confidence",
+        "parameters"
+    ],
+    "properties": {
+        "timestamp": {
+            "type": "number"
+        },
+        "confidence": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+        },
+        "reasoning": {
+            "type": "string"
+        },
+        "priority": {
+            "type": "string",
+            "enum": [
+                "low",
+                "medium",
+                "high",
+                "critical"
+            ]
+        },
+        "parameters": {
+            "type": "object",
+            "required": [
+                "prompting",
+                "environment",
+                "gameplay",
+                "timing"
+            ],
+            "properties": {
+                "prompting": {
+                    "type": "object",
+                    "properties": {
+                        "method": {
+                            "type": "array",
+                            "items": {
+                                "type": "string",
+                                "enum": [
+                                    "image",
+                                    "animation",
+                                    "voice",
+                                    "text",
+                                    "character"
+                                ]
+                            }
+                        },
+                        "voice": {
+                            "type": "object",
+                            "properties": {
+                                "enabled": {
+                                    "type": "boolean"
+                                },
+                                "nature": {
+                                    "type": "string"
+                                },
+                                "tone": {
+                                    "type": "number"
+                                },
+                                "speed": {
+                                    "type": "number"
+                                }
+                            }
+                        },
+                        "text": {
+                            "type": "object"
+                        },
+                        "image": {
+                            "type": "object"
+                        },
+                        "animation": {
+                            "type": "object"
+                        },
+                        "character": {
+                            "type": "object"
+                        }
+                    }
+                },
+                "environment": {
+                    "type": "object",
+                    "properties": {
+                        "clutterLevel": {
+                            "type": "number"
+                        },
+                        "lighting": {
+                            "type": "object",
+                            "properties": {
+                                "brightness": {
+                                    "type": "number"
+                                },
+                                "warmth": {
+                                    "type": "number"
+                                }
+                            }
+                        },
+                        "ambient": {
+                            "type": "object",
+                            "properties": {
+                                "type": {
+                                    "type": "string"
+                                },
+                                "volume": {
+                                    "type": "number"
+                                }
+                            }
+                        }
+                    }
+                },
+                "gameplay": {
+                    "type": "object",
+                    "properties": {
+                        "snapTolerance": {
+                            "type": "number"
+                        },
+                        "highlightTarget": {
+                            "type": "boolean"
+                        },
+                        "guidePathStyle": {
+                            "type": "string"
+                        },
+                        "hintDelay": {
+                            "type": "number"
+                        }
+                    }
+                },
+                "timing": {
+                    "type": "object",
+                    "properties": {
+                        "suggestBreakIn": {
+                            "type": "number"
+                        },
+                        "maxStepTime": {
+                            "type": "number"
+                        },
+                        "sessionTimeLimit": {
+                            "type": "number"
+                        }
+                    }
+                }
+            }
+        },
+        "actions": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "type": {
+                        "type": "string"
+                    },
+                    "payload": {
+                        "type": "object"
+                    }
+                }
+            }
+        },
+        "insights": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "category": {
+                        "type": "string"
+                    },
+                    "observation": {
+                        "type": "string"
+                    },
+                    "severity": {
+                        "type": "string",
+                        "enum": [
+                            "info",
+                            "note",
+                            "concern"
+                        ]
+                    }
+                }
+            }
+        }
+    }
+}

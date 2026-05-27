@@ -1,0 +1,115 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "StudentProfile",
+    "type": "object",
+    "required": [
+        "id",
+        "name",
+        "neurodiversityType",
+        "modalities"
+    ],
+    "properties": {
+        "id": {
+            "type": "string"
+        },
+        "name": {
+            "type": "string"
+        },
+        "age": {
+            "type": "number"
+        },
+        "neurodiversityType": {
+            "type": "string",
+            "enum": [
+                "autism_spectrum",
+                "adhd",
+                "dyslexia",
+                "dyspraxia",
+                "dyscalculia",
+                "tourette",
+                "ocd",
+                "anxiety",
+                "sensory_processing",
+                "intellectual_disability",
+                "multiple",
+                "other"
+            ]
+        },
+        "modalities": {
+            "type": "object",
+            "required": [
+                "learningStyle",
+                "sensorySensitivity"
+            ],
+            "properties": {
+                "learningStyle": {
+                    "type": "array",
+                    "items": {
+                        "type": "string",
+                        "enum": [
+                            "visual",
+                            "auditory",
+                            "kinesthetic",
+                            "reading_writing"
+                        ]
+                    }
+                },
+                "sensorySensitivity": {
+                    "type": "object",
+                    "properties": {
+                        "visual": {
+                            "type": "string",
+                            "enum": [
+                                "hypo",
+                                "typical",
+                                "hyper"
+                            ]
+                        },
+                        "auditory": {
+                            "type": "string",
+                            "enum": [
+                                "hypo",
+                                "typical",
+                                "hyper"
+                            ]
+                        },
+                        "tactile": {
+                            "type": "string",
+                            "enum": [
+                                "hypo",
+                                "typical",
+                                "hyper"
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "likes": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            }
+        },
+        "dislikes": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            }
+        },
+        "goals": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "goal": {
+                        "type": "string"
+                    },
+                    "priority": {
+                        "type": "string"
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,145 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "GameTelemetry",
+    "type": "object",
+    "required": [
+        "sessionId",
+        "timestamp",
+        "tracking",
+        "gameState"
+    ],
+    "properties": {
+        "sessionId": {
+            "type": "string"
+        },
+        "timestamp": {
+            "type": "number"
+        },
+        "frameNumber": {
+            "type": "number"
+        },
+        "tracking": {
+            "type": "object",
+            "required": [
+                "headGaze",
+                "hands",
+                "playerPosition"
+            ],
+            "properties": {
+                "headGaze": {
+                    "type": "object",
+                    "properties": {
+                        "expected": {
+                            "$ref": "#/definitions/Vector3"
+                        },
+                        "actual": {
+                            "$ref": "#/definitions/Vector3"
+                        },
+                        "delta": {
+                            "$ref": "#/definitions/Vector3"
+                        }
+                    }
+                },
+                "hands": {
+                    "type": "object",
+                    "properties": {
+                        "dominant": {
+                            "$ref": "#/definitions/HandData"
+                        },
+                        "nonDominant": {
+                            "$ref": "#/definitions/HandData"
+                        }
+                    }
+                },
+                "playerPosition": {
+                    "type": "object",
+                    "properties": {
+                        "position": {
+                            "$ref": "#/definitions/Vector3"
+                        },
+                        "rotation": {
+                            "type": "object",
+                            "properties": {
+                                "pitch": {
+                                    "type": "number"
+                                },
+                                "yaw": {
+                                    "type": "number"
+                                },
+                                "roll": {
+                                    "type": "number"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "gameState": {
+            "type": "object",
+            "properties": {
+                "currentRecipe": {
+                    "type": "string"
+                },
+                "currentStepIndex": {
+                    "type": "number"
+                },
+                "stepName": {
+                    "type": "string"
+                }
+            }
+        },
+        "metrics": {
+            "type": "object",
+            "properties": {
+                "attentionScore": {
+                    "type": "number"
+                },
+                "stabilityScore": {
+                    "type": "number"
+                },
+                "progressScore": {
+                    "type": "number"
+                },
+                "restlessnessIndex": {
+                    "type": "number"
+                }
+            }
+        }
+    },
+    "definitions": {
+        "Vector3": {
+            "type": "object",
+            "required": [
+                "x",
+                "y",
+                "z"
+            ],
+            "properties": {
+                "x": {
+                    "type": "number"
+                },
+                "y": {
+                    "type": "number"
+                },
+                "z": {
+                    "type": "number"
+                }
+            }
+        },
+        "HandData": {
+            "type": "object",
+            "properties": {
+                "position": {
+                    "$ref": "#/definitions/Vector3"
+                },
+                "gesture": {
+                    "type": "string"
+                },
+                "confidence": {
+                    "type": "number"
+                }
+            }
+        }
+    }
+}

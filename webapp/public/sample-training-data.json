@@ -1,0 +1,168 @@
+{
+  "student": {
+    "id": "student-test-001",
+    "profile": {
+      "neurodiversityType": "autism_spectrum",
+      "modalities": ["visual_learner", "routine_preference", "sensory_sensitivity_high"],
+      "likes": ["music", "bright colors", "animals", "patterns"],
+      "dislikes": ["loud noises", "crowded spaces", "sudden changes"],
+      "age": 14,
+      "previousSessions": 5,
+      "therapistNotes": "Responds well to visual cues. Needs extra time between steps. Shows improvement with consistent routines."
+    }
+  },
+  "currentSession": {
+    "sessionId": "session-demo-001",
+    "duration": 480000,
+    "currentTask": "burger_assembly",
+    "currentStep": 4,
+    "totalSteps": 6,
+    "aggregatedMetrics": {
+      "avgAttentionScore": 0.72,
+      "avgStabilityScore": 0.65,
+      "completionRate": 0.67,
+      "errorCount": 2,
+      "avgStepTimeMs": 45000,
+      "frustrationIndicators": 0.35,
+      "engagementTrend": "steady"
+    },
+    "recentEvents": [
+      {"type": "step_complete", "timestamp": 1703520000000, "details": {"stepIndex": 3, "timeTaken": 42000}},
+      {"type": "hint_shown", "timestamp": 1703519800000, "details": {"stepIndex": 3, "hintType": "visual"}},
+      {"type": "step_complete", "timestamp": 1703519500000, "details": {"stepIndex": 2, "timeTaken": 38000}},
+      {"type": "step_error", "timestamp": 1703519200000, "details": {"stepIndex": 2, "errorType": "wrong_placement"}},
+      {"type": "step_complete", "timestamp": 1703518900000, "details": {"stepIndex": 1, "timeTaken": 35000}}
+    ],
+    "recentTelemetry": [
+      {
+        "timestamp": 1703520000000,
+        "frameNumber": 14400,
+        "tracking": {
+          "headGaze": {
+            "expected": {"x": 0, "y": 1.6, "z": -0.5},
+            "actual": {"x": 0.05, "y": 1.58, "z": -0.48},
+            "delta": {"x": 0.05, "y": -0.02, "z": 0.02},
+            "deltaRate": {"x": 0.01, "y": 0.005, "z": 0.008}
+          },
+          "hands": {
+            "dominant": {
+              "position": {"x": 0.2, "y": 1.0, "z": -0.3},
+              "velocity": {"x": 0.1, "y": 0.05, "z": 0.08},
+              "gesture": "pinch",
+              "confidence": 0.92
+            },
+            "nonDominant": {
+              "position": {"x": -0.15, "y": 0.95, "z": -0.25},
+              "velocity": {"x": 0.02, "y": 0.01, "z": 0.02},
+              "gesture": "open",
+              "confidence": 0.88
+            }
+          },
+          "playerPosition": {
+            "position": {"x": 0, "y": 0, "z": 0},
+            "rotation": {"pitch": 0, "yaw": 0, "roll": 0},
+            "deltaFromExpected": 0.05,
+            "movementRate": 0.02
+          }
+        },
+        "gameState": {
+          "currentRecipe": "burger",
+          "currentStepIndex": 4,
+          "totalSteps": 6,
+          "stepName": "Add Tomato",
+          "stepStartTime": 1703519800000,
+          "stepElapsed": 200000,
+          "ingredients": {
+            "active": {
+              "id": "tomato_slice",
+              "name": "Tomato",
+              "startPosition": {"x": 0.3, "y": 1.0, "z": -0.8},
+              "currentPosition": {"x": 0.15, "y": 1.05, "z": -0.55},
+              "targetPosition": {"x": 0, "y": 1.0, "z": -0.5},
+              "distanceToTarget": 0.16,
+              "isHeld": true
+            }
+          }
+        },
+        "metrics": {
+          "attentionScore": 0.75,
+          "stabilityScore": 0.68,
+          "progressScore": 0.67,
+          "restlessnessIndex": 0.25
+        }
+      }
+    ]
+  },
+  "historicalPatterns": {
+    "optimalPromptingStyle": "visual with voice",
+    "preferredEnvironment": {
+      "clutterLevel": 1,
+      "ambientSound": "nature",
+      "colorPreferences": ["blue", "green", "soft pastels"]
+    },
+    "peakPerformanceConditions": {
+      "optimalSessionLengthMinutes": 15,
+      "breakFrequencyMinutes": 7,
+      "bestTimeOfDay": "morning",
+      "taskDifficulty": "easy"
+    },
+    "commonChallenges": [
+      "maintaining focus beyond 10 minutes",
+      "fine motor precision",
+      "transitioning between steps"
+    ],
+    "successFactors": [
+      "clear visual instructions",
+      "calm environment",
+      "frequent encouragement",
+      "predictable routine"
+    ]
+  },
+  "currentParams": {
+    "prompting": {
+      "method": ["voice", "image"],
+      "voice": {
+        "enabled": true,
+        "nature": "simple",
+        "tone": 2,
+        "type": "directive",
+        "gender": "female",
+        "language": "en",
+        "voiceProfile": "generic_calm",
+        "speed": 0.9
+      },
+      "text": {
+        "enabled": true,
+        "nature": "simple",
+        "fontSize": "large",
+        "showDuration": 0
+      },
+      "image": {
+        "enabled": true,
+        "showCompletionPreview": true,
+        "showStepPreview": true
+      }
+    },
+    "environment": {
+      "clutterLevel": 2,
+      "lighting": {"brightness": 1.0, "warmth": 0.5},
+      "ambient": {"type": "nature", "volume": 0.2}
+    },
+    "gameplay": {
+      "snapTolerance": 0.15,
+      "highlightTarget": true,
+      "highlightIntensity": 0.7,
+      "showGuidePath": false,
+      "guidePathStyle": "arrow",
+      "encouragementFrequency": "medium",
+      "errorTolerance": 3,
+      "hintDelay": 8000
+    },
+    "timing": {
+      "suggestBreakIn": 600000,
+      "maxStepTime": 60000,
+      "pauseOnError": false,
+      "sessionTimeLimit": 1800000
+    }
+  }
+}

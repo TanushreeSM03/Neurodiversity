@@ -1,0 +1,209 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "AIAgentInput",
+    "type": "object",
+    "required": [
+        "student",
+        "currentSession"
+    ],
+    "properties": {
+        "student": {
+            "type": "object",
+            "required": [
+                "id",
+                "profile"
+            ],
+            "properties": {
+                "id": {
+                    "type": "string"
+                },
+                "profile": {
+                    "type": "object",
+                    "required": [
+                        "neurodiversityType"
+                    ],
+                    "properties": {
+                        "neurodiversityType": {
+                            "type": "string",
+                            "enum": [
+                                "autism_spectrum",
+                                "adhd",
+                                "dyslexia",
+                                "dyspraxia",
+                                "dyscalculia",
+                                "tourette",
+                                "ocd",
+                                "anxiety",
+                                "sensory_processing",
+                                "intellectual_disability",
+                                "multiple",
+                                "other"
+                            ]
+                        },
+                        "modalities": {
+                            "type": "array",
+                            "items": {
+                                "type": "string"
+                            }
+                        },
+                        "likes": {
+                            "type": "array",
+                            "items": {
+                                "type": "string"
+                            }
+                        },
+                        "dislikes": {
+                            "type": "array",
+                            "items": {
+                                "type": "string"
+                            }
+                        },
+                        "age": {
+                            "type": "number"
+                        },
+                        "previousSessions": {
+                            "type": "number"
+                        },
+                        "therapistNotes": {
+                            "type": "string"
+                        }
+                    }
+                }
+            }
+        },
+        "currentSession": {
+            "type": "object",
+            "required": [
+                "duration",
+                "currentTask",
+                "aggregatedMetrics"
+            ],
+            "properties": {
+                "sessionId": {
+                    "type": "string"
+                },
+                "duration": {
+                    "type": "number"
+                },
+                "currentTask": {
+                    "type": "string",
+                    "enum": [
+                        "burger_assembly",
+                        "sandwich_assembly",
+                        "pizza_assembly"
+                    ]
+                },
+                "currentStep": {
+                    "type": "number"
+                },
+                "totalSteps": {
+                    "type": "number"
+                },
+                "aggregatedMetrics": {
+                    "type": "object",
+                    "properties": {
+                        "avgAttentionScore": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 1
+                        },
+                        "avgStabilityScore": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 1
+                        },
+                        "completionRate": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 1
+                        },
+                        "errorCount": {
+                            "type": "number"
+                        },
+                        "avgStepTimeMs": {
+                            "type": "number"
+                        },
+                        "frustrationIndicators": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 1
+                        },
+                        "engagementTrend": {
+                            "type": "string",
+                            "enum": [
+                                "improving",
+                                "steady",
+                                "declining"
+                            ]
+                        }
+                    }
+                },
+                "recentEvents": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "type": {
+                                "type": "string"
+                            },
+                            "timestamp": {
+                                "type": "number"
+                            },
+                            "details": {
+                                "type": "object"
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "historicalPatterns": {
+            "type": "object",
+            "properties": {
+                "optimalPromptingStyle": {
+                    "type": "string"
+                },
+                "preferredEnvironment": {
+                    "type": "object"
+                },
+                "peakPerformanceConditions": {
+                    "type": "object"
+                },
+                "commonChallenges": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "successFactors": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                }
+            }
+        },
+        "currentParams": {
+            "$ref": "#/definitions/GameParameters"
+        }
+    },
+    "definitions": {
+        "GameParameters": {
+            "type": "object",
+            "properties": {
+                "prompting": {
+                    "type": "object"
+                },
+                "environment": {
+                    "type": "object"
+                },
+                "gameplay": {
+                    "type": "object"
+                },
+                "timing": {
+                    "type": "object"
+                }
+            }
+        }
+    }
+}

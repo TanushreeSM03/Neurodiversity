@@ -1,0 +1,565 @@
+{
+  "sessionId": "vr-session-001",
+  "studentId": "student-123",
+  "taskType": "burger_assembly",
+  "startTime": 1703673600000,
+  "endTime": 1703674500000,
+  "customThresholds": {
+    "headGaze": {
+      "maxDegreeDeviation": 45,
+      "attentionThreshold": 15
+    },
+    "bodyPosition": {
+      "maxDistance": 0.5,
+      "stabilityThreshold": 0.1
+    }
+  },
+  "stepEvents": [
+    {
+      "type": "step_start",
+      "stepIndex": 0,
+      "stepName": "Place bottom bun",
+      "timestamp": 1703673600000
+    },
+    {
+      "type": "object_picked",
+      "stepIndex": 0,
+      "stepName": "Place bottom bun",
+      "timestamp": 1703673605000,
+      "details": {
+        "objectId": "bottom_bun",
+        "position": { "x": 0.5, "y": 0.8, "z": 0.3 }
+      }
+    },
+    {
+      "type": "object_placed",
+      "stepIndex": 0,
+      "stepName": "Place bottom bun",
+      "timestamp": 1703673620000,
+      "details": {
+        "objectId": "bottom_bun",
+        "position": { "x": 0.0, "y": 0.5, "z": 0.0 },
+        "distanceToTarget": 0.05
+      }
+    },
+    {
+      "type": "step_complete",
+      "stepIndex": 0,
+      "stepName": "Place bottom bun",
+      "timestamp": 1703673621000
+    },
+    {
+      "type": "step_start",
+      "stepIndex": 1,
+      "stepName": "Add patty",
+      "timestamp": 1703673622000
+    },
+    {
+      "type": "object_picked",
+      "stepIndex": 1,
+      "stepName": "Add patty",
+      "timestamp": 1703673630000,
+      "details": {
+        "objectId": "patty",
+        "position": { "x": -0.3, "y": 0.9, "z": 0.2 }
+      }
+    },
+    {
+      "type": "step_error",
+      "stepIndex": 1,
+      "stepName": "Add patty",
+      "timestamp": 1703673645000,
+      "details": {
+        "errorType": "wrong_placement",
+        "distanceToTarget": 0.25
+      }
+    },
+    {
+      "type": "step_retry",
+      "stepIndex": 1,
+      "stepName": "Add patty",
+      "timestamp": 1703673650000
+    },
+    {
+      "type": "object_placed",
+      "stepIndex": 1,
+      "stepName": "Add patty",
+      "timestamp": 1703673665000,
+      "details": {
+        "objectId": "patty",
+        "position": { "x": 0.02, "y": 0.55, "z": 0.01 },
+        "distanceToTarget": 0.08
+      }
+    },
+    {
+      "type": "step_complete",
+      "stepIndex": 1,
+      "stepName": "Add patty",
+      "timestamp": 1703673666000
+    },
+    {
+      "type": "step_start",
+      "stepIndex": 2,
+      "stepName": "Add cheese",
+      "timestamp": 1703673670000
+    },
+    {
+      "type": "object_picked",
+      "stepIndex": 2,
+      "stepName": "Add cheese",
+      "timestamp": 1703673678000,
+      "details": {
+        "objectId": "cheese",
+        "position": { "x": 0.4, "y": 0.85, "z": -0.1 }
+      }
+    },
+    {
+      "type": "object_placed",
+      "stepIndex": 2,
+      "stepName": "Add cheese",
+      "timestamp": 1703673695000,
+      "details": {
+        "objectId": "cheese",
+        "position": { "x": 0.01, "y": 0.6, "z": 0.0 },
+        "distanceToTarget": 0.04
+      }
+    },
+    {
+      "type": "step_complete",
+      "stepIndex": 2,
+      "stepName": "Add cheese",
+      "timestamp": 1703673696000
+    },
+    {
+      "type": "step_start",
+      "stepIndex": 3,
+      "stepName": "Add lettuce",
+      "timestamp": 1703673700000
+    },
+    {
+      "type": "hint_shown",
+      "stepIndex": 3,
+      "stepName": "Add lettuce",
+      "timestamp": 1703673720000
+    },
+    {
+      "type": "object_picked",
+      "stepIndex": 3,
+      "stepName": "Add lettuce",
+      "timestamp": 1703673725000,
+      "details": {
+        "objectId": "lettuce",
+        "position": { "x": -0.5, "y": 0.7, "z": 0.4 }
+      }
+    },
+    {
+      "type": "object_placed",
+      "stepIndex": 3,
+      "stepName": "Add lettuce",
+      "timestamp": 1703673745000,
+      "details": {
+        "objectId": "lettuce",
+        "position": { "x": 0.0, "y": 0.65, "z": 0.02 },
+        "distanceToTarget": 0.06
+      }
+    },
+    {
+      "type": "step_complete",
+      "stepIndex": 3,
+      "stepName": "Add lettuce",
+      "timestamp": 1703673746000
+    },
+    {
+      "type": "step_start",
+      "stepIndex": 4,
+      "stepName": "Add tomato",
+      "timestamp": 1703673750000
+    },
+    {
+      "type": "object_picked",
+      "stepIndex": 4,
+      "stepName": "Add tomato",
+      "timestamp": 1703673758000,
+      "details": {
+        "objectId": "tomato",
+        "position": { "x": 0.6, "y": 0.75, "z": 0.2 }
+      }
+    },
+    {
+      "type": "object_placed",
+      "stepIndex": 4,
+      "stepName": "Add tomato",
+      "timestamp": 1703673775000,
+      "details": {
+        "objectId": "tomato",
+        "position": { "x": 0.03, "y": 0.7, "z": 0.0 },
+        "distanceToTarget": 0.07
+      }
+    },
+    {
+      "type": "step_complete",
+      "stepIndex": 4,
+      "stepName": "Add tomato",
+      "timestamp": 1703673776000
+    },
+    {
+      "type": "step_start",
+      "stepIndex": 5,
+      "stepName": "Place top bun",
+      "timestamp": 1703673780000
+    },
+    {
+      "type": "object_picked",
+      "stepIndex": 5,
+      "stepName": "Place top bun",
+      "timestamp": 1703673788000,
+      "details": {
+        "objectId": "top_bun",
+        "position": { "x": 0.3, "y": 0.9, "z": -0.2 }
+      }
+    },
+    {
+      "type": "object_placed",
+      "stepIndex": 5,
+      "stepName": "Place top bun",
+      "timestamp": 1703673805000,
+      "details": {
+        "objectId": "top_bun",
+        "position": { "x": 0.0, "y": 0.75, "z": 0.0 },
+        "distanceToTarget": 0.03
+      }
+    },
+    {
+      "type": "step_complete",
+      "stepIndex": 5,
+      "stepName": "Place top bun",
+      "timestamp": 1703673806000
+    }
+  ],
+  "telemetryFrames": [
+    {
+      "sessionId": "vr-session-001",
+      "timestamp": 1703673600000,
+      "frameNumber": 1,
+      "tracking": {
+        "headGaze": {
+          "expected": { "x": 0.0, "y": 0.0, "z": 1.0 },
+          "actual": { "x": 0.05, "y": 0.02, "z": 0.98 },
+          "delta": { "x": 0.05, "y": 0.02, "z": -0.02 },
+          "deltaRate": { "x": 0.01, "y": 0.005, "z": -0.005 }
+        },
+        "hands": {
+          "dominant": {
+            "position": { "x": 0.3, "y": 0.8, "z": 0.4 },
+            "velocity": { "x": 0.1, "y": 0.05, "z": 0.08 },
+            "gesture": "open",
+            "confidence": 0.95
+          },
+          "nonDominant": {
+            "position": { "x": -0.3, "y": 0.75, "z": 0.3 },
+            "velocity": { "x": 0.02, "y": 0.01, "z": 0.01 },
+            "gesture": "open",
+            "confidence": 0.92
+          }
+        },
+        "playerPosition": {
+          "position": { "x": 0.0, "y": 1.5, "z": -0.5 },
+          "rotation": { "pitch": 0, "yaw": 0, "roll": 0 },
+          "deltaFromExpected": 0.05,
+          "movementRate": 0.02
+        }
+      },
+      "gameState": {
+        "currentRecipe": "burger",
+        "currentStepIndex": 0,
+        "totalSteps": 6,
+        "stepName": "Place bottom bun",
+        "stepStartTime": 1703673600000,
+        "stepElapsed": 0,
+        "ingredients": {
+          "active": null
+        }
+      },
+      "metrics": {
+        "attentionScore": 0.92,
+        "stabilityScore": 0.88,
+        "progressScore": 0.0,
+        "restlessnessIndex": 0.1
+      }
+    },
+    {
+      "sessionId": "vr-session-001",
+      "timestamp": 1703673615000,
+      "frameNumber": 450,
+      "tracking": {
+        "headGaze": {
+          "expected": { "x": 0.0, "y": -0.1, "z": 1.0 },
+          "actual": { "x": 0.08, "y": -0.05, "z": 0.95 },
+          "delta": { "x": 0.08, "y": 0.05, "z": -0.05 },
+          "deltaRate": { "x": 0.02, "y": 0.01, "z": -0.01 }
+        },
+        "hands": {
+          "dominant": {
+            "position": { "x": 0.1, "y": 0.6, "z": 0.2 },
+            "velocity": { "x": 0.3, "y": 0.2, "z": 0.15 },
+            "gesture": "pinch",
+            "confidence": 0.98
+          },
+          "nonDominant": {
+            "position": { "x": -0.25, "y": 0.7, "z": 0.25 },
+            "velocity": { "x": 0.01, "y": 0.0, "z": 0.01 },
+            "gesture": "open",
+            "confidence": 0.90
+          }
+        },
+        "playerPosition": {
+          "position": { "x": 0.02, "y": 1.5, "z": -0.48 },
+          "rotation": { "pitch": -5, "yaw": 2, "roll": 0 },
+          "deltaFromExpected": 0.08,
+          "movementRate": 0.05
+        }
+      },
+      "gameState": {
+        "currentRecipe": "burger",
+        "currentStepIndex": 0,
+        "totalSteps": 6,
+        "stepName": "Place bottom bun",
+        "stepStartTime": 1703673600000,
+        "stepElapsed": 15000,
+        "ingredients": {
+          "active": {
+            "id": "bottom_bun",
+            "name": "Bottom Bun",
+            "startPosition": { "x": 0.5, "y": 0.8, "z": 0.3 },
+            "currentPosition": { "x": 0.1, "y": 0.6, "z": 0.2 },
+            "targetPosition": { "x": 0.0, "y": 0.5, "z": 0.0 },
+            "distanceToTarget": 0.25,
+            "isHeld": true
+          }
+        }
+      },
+      "metrics": {
+        "attentionScore": 0.85,
+        "stabilityScore": 0.82,
+        "progressScore": 0.15,
+        "restlessnessIndex": 0.18
+      }
+    },
+    {
+      "sessionId": "vr-session-001",
+      "timestamp": 1703673650000,
+      "frameNumber": 1500,
+      "tracking": {
+        "headGaze": {
+          "expected": { "x": 0.0, "y": -0.1, "z": 1.0 },
+          "actual": { "x": 0.15, "y": 0.1, "z": 0.88 },
+          "delta": { "x": 0.15, "y": 0.2, "z": -0.12 },
+          "deltaRate": { "x": 0.05, "y": 0.04, "z": -0.03 }
+        },
+        "hands": {
+          "dominant": {
+            "position": { "x": 0.2, "y": 0.7, "z": 0.3 },
+            "velocity": { "x": 0.5, "y": 0.3, "z": 0.4 },
+            "gesture": "pinch",
+            "confidence": 0.88
+          },
+          "nonDominant": {
+            "position": { "x": -0.2, "y": 0.65, "z": 0.2 },
+            "velocity": { "x": 0.15, "y": 0.1, "z": 0.08 },
+            "gesture": "open",
+            "confidence": 0.85
+          }
+        },
+        "playerPosition": {
+          "position": { "x": 0.1, "y": 1.48, "z": -0.45 },
+          "rotation": { "pitch": -8, "yaw": 5, "roll": 2 },
+          "deltaFromExpected": 0.15,
+          "movementRate": 0.12
+        }
+      },
+      "gameState": {
+        "currentRecipe": "burger",
+        "currentStepIndex": 1,
+        "totalSteps": 6,
+        "stepName": "Add patty",
+        "stepStartTime": 1703673622000,
+        "stepElapsed": 28000,
+        "ingredients": {
+          "active": {
+            "id": "patty",
+            "name": "Patty",
+            "startPosition": { "x": -0.3, "y": 0.9, "z": 0.2 },
+            "currentPosition": { "x": 0.2, "y": 0.7, "z": 0.3 },
+            "targetPosition": { "x": 0.0, "y": 0.55, "z": 0.0 },
+            "distanceToTarget": 0.35,
+            "isHeld": true
+          }
+        }
+      },
+      "metrics": {
+        "attentionScore": 0.65,
+        "stabilityScore": 0.58,
+        "progressScore": 0.25,
+        "restlessnessIndex": 0.42
+      }
+    },
+    {
+      "sessionId": "vr-session-001",
+      "timestamp": 1703673700000,
+      "frameNumber": 3000,
+      "tracking": {
+        "headGaze": {
+          "expected": { "x": 0.0, "y": -0.15, "z": 1.0 },
+          "actual": { "x": 0.1, "y": -0.1, "z": 0.92 },
+          "delta": { "x": 0.1, "y": 0.05, "z": -0.08 },
+          "deltaRate": { "x": 0.02, "y": 0.01, "z": -0.02 }
+        },
+        "hands": {
+          "dominant": {
+            "position": { "x": 0.0, "y": 0.65, "z": 0.1 },
+            "velocity": { "x": 0.15, "y": 0.1, "z": 0.12 },
+            "gesture": "closed",
+            "confidence": 0.95
+          },
+          "nonDominant": {
+            "position": { "x": -0.3, "y": 0.6, "z": 0.15 },
+            "velocity": { "x": 0.02, "y": 0.01, "z": 0.02 },
+            "gesture": "open",
+            "confidence": 0.92
+          }
+        },
+        "playerPosition": {
+          "position": { "x": 0.03, "y": 1.5, "z": -0.5 },
+          "rotation": { "pitch": -10, "yaw": 0, "roll": 0 },
+          "deltaFromExpected": 0.06,
+          "movementRate": 0.03
+        }
+      },
+      "gameState": {
+        "currentRecipe": "burger",
+        "currentStepIndex": 3,
+        "totalSteps": 6,
+        "stepName": "Add lettuce",
+        "stepStartTime": 1703673700000,
+        "stepElapsed": 0,
+        "ingredients": {
+          "active": null
+        }
+      },
+      "metrics": {
+        "attentionScore": 0.78,
+        "stabilityScore": 0.85,
+        "progressScore": 0.50,
+        "restlessnessIndex": 0.15
+      }
+    },
+    {
+      "sessionId": "vr-session-001",
+      "timestamp": 1703673750000,
+      "frameNumber": 4500,
+      "tracking": {
+        "headGaze": {
+          "expected": { "x": 0.0, "y": -0.1, "z": 1.0 },
+          "actual": { "x": 0.12, "y": -0.05, "z": 0.90 },
+          "delta": { "x": 0.12, "y": 0.05, "z": -0.1 },
+          "deltaRate": { "x": 0.03, "y": 0.02, "z": -0.02 }
+        },
+        "hands": {
+          "dominant": {
+            "position": { "x": 0.1, "y": 0.7, "z": 0.2 },
+            "velocity": { "x": 0.2, "y": 0.15, "z": 0.18 },
+            "gesture": "pinch",
+            "confidence": 0.92
+          },
+          "nonDominant": {
+            "position": { "x": -0.28, "y": 0.68, "z": 0.18 },
+            "velocity": { "x": 0.03, "y": 0.02, "z": 0.02 },
+            "gesture": "open",
+            "confidence": 0.88
+          }
+        },
+        "playerPosition": {
+          "position": { "x": 0.05, "y": 1.49, "z": -0.52 },
+          "rotation": { "pitch": -8, "yaw": 3, "roll": 1 },
+          "deltaFromExpected": 0.08,
+          "movementRate": 0.04
+        }
+      },
+      "gameState": {
+        "currentRecipe": "burger",
+        "currentStepIndex": 4,
+        "totalSteps": 6,
+        "stepName": "Add tomato",
+        "stepStartTime": 1703673750000,
+        "stepElapsed": 0,
+        "ingredients": {
+          "active": null
+        }
+      },
+      "metrics": {
+        "attentionScore": 0.72,
+        "stabilityScore": 0.80,
+        "progressScore": 0.67,
+        "restlessnessIndex": 0.22
+      }
+    },
+    {
+      "sessionId": "vr-session-001",
+      "timestamp": 1703673800000,
+      "frameNumber": 6000,
+      "tracking": {
+        "headGaze": {
+          "expected": { "x": 0.0, "y": -0.1, "z": 1.0 },
+          "actual": { "x": 0.18, "y": 0.05, "z": 0.85 },
+          "delta": { "x": 0.18, "y": 0.15, "z": -0.15 },
+          "deltaRate": { "x": 0.04, "y": 0.03, "z": -0.03 }
+        },
+        "hands": {
+          "dominant": {
+            "position": { "x": 0.05, "y": 0.75, "z": 0.1 },
+            "velocity": { "x": 0.25, "y": 0.2, "z": 0.22 },
+            "gesture": "pinch",
+            "confidence": 0.90
+          },
+          "nonDominant": {
+            "position": { "x": -0.25, "y": 0.72, "z": 0.12 },
+            "velocity": { "x": 0.05, "y": 0.03, "z": 0.04 },
+            "gesture": "point",
+            "confidence": 0.85
+          }
+        },
+        "playerPosition": {
+          "position": { "x": 0.08, "y": 1.48, "z": -0.55 },
+          "rotation": { "pitch": -12, "yaw": 5, "roll": 2 },
+          "deltaFromExpected": 0.12,
+          "movementRate": 0.08
+        }
+      },
+      "gameState": {
+        "currentRecipe": "burger",
+        "currentStepIndex": 5,
+        "totalSteps": 6,
+        "stepName": "Place top bun",
+        "stepStartTime": 1703673780000,
+        "stepElapsed": 20000,
+        "ingredients": {
+          "active": {
+            "id": "top_bun",
+            "name": "Top Bun",
+            "startPosition": { "x": 0.3, "y": 0.9, "z": -0.2 },
+            "currentPosition": { "x": 0.05, "y": 0.75, "z": 0.1 },
+            "targetPosition": { "x": 0.0, "y": 0.75, "z": 0.0 },
+            "distanceToTarget": 0.12,
+            "isHeld": true
+          }
+        }
+      },
+      "metrics": {
+        "attentionScore": 0.68,
+        "stabilityScore": 0.72,
+        "progressScore": 0.85,
+        "restlessnessIndex": 0.32
+      }
+    }
+  ]
+}
